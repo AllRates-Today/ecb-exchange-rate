@@ -32,39 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-14 by European Central Bank — 29 rates. Updated 2026-12-15.</summary>
+<summary>Table as text: published 2026-12-15 by European Central Bank — 29 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | AUD | reference | 1.6583 |
-| EUR | BRL | reference | 6.2002 |
-| EUR | CAD | reference | 1.5507 |
-| EUR | CHF | reference | 0.9306 |
-| EUR | CNY | reference | 7.1966 |
-| EUR | CZK | reference | 24.515 |
-| EUR | DKK | reference | 7.4754 |
-| EUR | GBP | reference | 0.83538 |
-| EUR | HKD | reference | 8.4236 |
-| EUR | HUF | reference | 368.15 |
-| EUR | IDR | reference | 19806.18 |
-| EUR | ILS | reference | 3.5726 |
-| EUR | INR | reference | 99.145 |
-| EUR | ISK | reference | 136.8 |
-| EUR | JPY | reference | 174.07 |
-| EUR | KRW | reference | 1425.31 |
-| EUR | MXN | reference | 21.4352 |
-| EUR | MYR | reference | 4.4887 |
-| EUR | NOK | reference | 10.7695 |
-| EUR | NZD | reference | 2.0043 |
-| EUR | PHP | reference | 68.947 |
-| EUR | PLN | reference | 4.4663 |
-| EUR | RON | reference | 5.3487 |
-| EUR | SEK | reference | 11.2915 |
-| EUR | SGD | reference | 1.3968 |
-| EUR | THB | reference | 36.628 |
-| EUR | TRY | reference | 55.0944 |
-| EUR | USD | reference | 1.0754 |
-| EUR | ZAR | reference | 18.8983 |
+| EUR | AUD | reference | 1.6661 |
+| EUR | BRL | reference | 6.2064 |
+| EUR | CAD | reference | 1.549 |
+| EUR | CHF | reference | 0.9321 |
+| EUR | CNY | reference | 7.1896 |
+| EUR | CZK | reference | 24.494 |
+| EUR | DKK | reference | 7.4758 |
+| EUR | GBP | reference | 0.83685 |
+| EUR | HKD | reference | 8.408 |
+| EUR | HUF | reference | 368.45 |
+| EUR | IDR | reference | 19765.89 |
+| EUR | ILS | reference | 3.6025 |
+| EUR | INR | reference | 98.7385 |
+| EUR | ISK | reference | 136.6 |
+| EUR | JPY | reference | 173.92 |
+| EUR | KRW | reference | 1439.89 |
+| EUR | MXN | reference | 21.2325 |
+| EUR | MYR | reference | 4.4864 |
+| EUR | NOK | reference | 10.845 |
+| EUR | NZD | reference | 2.0054 |
+| EUR | PHP | reference | 68.759 |
+| EUR | PLN | reference | 4.4655 |
+| EUR | RON | reference | 5.3463 |
+| EUR | SEK | reference | 11.3465 |
+| EUR | SGD | reference | 1.3963 |
+| EUR | THB | reference | 36.46 |
+| EUR | TRY | reference | 55.0071 |
+| EUR | USD | reference | 1.0733 |
+| EUR | ZAR | reference | 18.8728 |
 
 </details>
 
